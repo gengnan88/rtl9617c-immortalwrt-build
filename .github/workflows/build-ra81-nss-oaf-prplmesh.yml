@@ -75,6 +75,18 @@ jobs:
           echo "=== custom package ==="
           find source/package/luci-app-prplmesh -maxdepth 4 -type f -print
 
+      - name: Fix RA81 board_id to 0x24
+        shell: bash
+        run: |
+          set -euo pipefail
+          board_id_file="source/target/linux/qualcommax/ipq50xx/base-files/lib/firmware/board_id-ahb-c000000.wifi"
+          test -f "$board_id_file"
+          # The NSS tag ships 0x23 while the DTS and board-2.bin use 0x24 (M81 board).
+          printf '0x24\n' > "$board_id_file"
+          test "$(cat "$board_id_file")" = "0x24"
+          grep -q 'qcom,board_id = <0x24>' source/target/linux/qualcommax/dts/ipq5000-ax3000.dts
+          echo "RA81 board_id fixed: $(cat "$board_id_file")"
+
       - name: Free disk space
         shell: bash
         run: |
@@ -246,8 +258,8 @@ jobs:
         with:
           name: build-info-ra81-nss-oaf-prplmesh
           path: |
-            config-${BUILD_TAG}.txt
-            build-${BUILD_TAG}.log
+            config-${{ env.BUILD_TAG }}.txt
+            build-${{ env.BUILD_TAG }}.log
           if-no-files-found: error
           retention-days: 14
 
