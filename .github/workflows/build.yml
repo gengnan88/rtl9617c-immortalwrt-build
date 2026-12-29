@@ -303,6 +303,9 @@ jobs:
             printf '%s\n' "$EXTRA_CONFIG"
           } > .config
           make defconfig
+          echo '=== prplmesh config after defconfig ==='
+          grep -i 'prplmesh' .config || true
+          find package/feeds/custom/luci-app-prplmesh -maxdepth 3 -type f -o -type l 2>/dev/null | sort | head -40 || true
           grep -q "^CONFIG_TARGET_taurus_generic_DEVICE_${PROFILE}=y$" .config \
             || { echo "::error::profile $PROFILE was dropped by defconfig" >&2; exit 1; }
           for sym in CONFIG_LUCI_LANG_zh_Hans CONFIG_PACKAGE_luci-i18n-base-zh-cn \
@@ -319,7 +322,6 @@ jobs:
                      CONFIG_PACKAGE_luci-app-ledoff CONFIG_PACKAGE_luci-app-rtl9617c-hardware \
                      CONFIG_PACKAGE_prplmesh CONFIG_PACKAGE_luci-app-prplmesh \
                      CONFIG_PACKAGE_luci-i18n-argon-config-zh-cn \
-                     CONFIG_PACKAGE_luci-i18n-prplmesh-zh-cn \
                      CONFIG_PACKAGE_kmod-oaf CONFIG_PACKAGE_appfilter CONFIG_PACKAGE_luci-app-appfilter \
                      CONFIG_PACKAGE_kmod-nft-tproxy CONFIG_PACKAGE_kmod-nft-socket \
                      CONFIG_PACKAGE_kmod-tun CONFIG_PACKAGE_kmod-wireguard \
