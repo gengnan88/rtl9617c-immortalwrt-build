@@ -283,6 +283,7 @@ jobs:
             echo 'CONFIG_TARGET_ROOTFS_INITRAMFS=y'
             echo 'CONFIG_TARGET_INITRAMFS_COMPRESSION_GZIP=y'
             echo 'CONFIG_CCACHE=y'
+            echo 'CONFIG_BUILD_LOG=y'
             echo 'CONFIG_PACKAGE_luci=y'
             echo 'CONFIG_LUCI_LANG_zh_Hans=y'
             echo 'CONFIG_PACKAGE_luci-i18n-base-zh-cn=y'
@@ -381,6 +382,18 @@ jobs:
             echo "::endgroup::"
             exit 1
           fi
+
+      - name: Upload Lucky package logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lucky-build-logs-${{ matrix.profile }}
+          path: |
+            logs/package/lucky
+            logs/package/luci-app-lucky
+            logs/package/luci-i18n-lucky-zh-cn
+          if-no-files-found: ignore
+          retention-days: 7
 
       - name: Collect images
         shell: bash
