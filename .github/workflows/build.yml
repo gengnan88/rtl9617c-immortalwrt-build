@@ -218,6 +218,11 @@ jobs:
       - name: Update and install feeds
         run: |
           ./scripts/feeds update -a
+          # Copy the Chinese translation BEFORE feeds install scans package metadata,
+          # otherwise tmp/.packageinfo is cached without luci-i18n-prplmesh-zh-cn.
+          test -f i18n/prplmesh/zh_Hans/luci-app-prplmesh.po
+          mkdir -p feeds/custom/luci-app-prplmesh/po/zh_Hans
+          cp i18n/prplmesh/zh_Hans/luci-app-prplmesh.po feeds/custom/luci-app-prplmesh/po/zh_Hans/
           # Use julyworlds prplMesh + LuCI instead of the older packages feed copy.
           rm -rf feeds/packages/net/prplmesh feeds/luci/applications/luci-app-prplmesh
           ./scripts/feeds install -a
@@ -321,6 +326,7 @@ jobs:
                      CONFIG_PACKAGE_luci-i18n-rtl9617c-multiwan-zh-cn \
                      CONFIG_PACKAGE_luci-app-ledoff CONFIG_PACKAGE_luci-app-rtl9617c-hardware \
                      CONFIG_PACKAGE_prplmesh CONFIG_PACKAGE_luci-app-prplmesh \
+                     CONFIG_PACKAGE_luci-i18n-prplmesh-zh-cn \
                      CONFIG_PACKAGE_luci-i18n-argon-config-zh-cn \
                      CONFIG_PACKAGE_kmod-oaf CONFIG_PACKAGE_appfilter CONFIG_PACKAGE_luci-app-appfilter \
                      CONFIG_PACKAGE_kmod-nft-tproxy CONFIG_PACKAGE_kmod-nft-socket \
