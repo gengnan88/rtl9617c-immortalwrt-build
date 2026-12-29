@@ -221,6 +221,9 @@ jobs:
           # Use julyworlds prplMesh + LuCI instead of the older packages feed copy.
           rm -rf feeds/packages/net/prplmesh feeds/luci/applications/luci-app-prplmesh
           ./scripts/feeds install -a
+          rm -rf package/feeds/packages/prplmesh package/feeds/packages/net/prplmesh
+          ./scripts/feeds install -f -p custom prplmesh
+          test -f package/feeds/custom/prplmesh/Makefile
 
       - name: Apply prplMesh Chinese translations
         run: |
