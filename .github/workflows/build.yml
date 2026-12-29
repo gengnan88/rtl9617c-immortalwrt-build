@@ -253,18 +253,20 @@ jobs:
           echo "argon version=$ARGON_VERSION commit=$ARGON_COMMIT"
           echo "ARGON_COMMIT=$ARGON_COMMIT" >> "$GITHUB_ENV"
 
-      - name: Add Lucky (DDNS / reverse proxy)
+      - name: Verify Lucky official 3.8.1 packages
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p package/custom
-          rm -rf package/custom/luci-app-lucky
-          git clone --depth 1 -b main https://github.com/sirpdboy/luci-app-lucky.git package/custom/luci-app-lucky
-          test -f package/custom/luci-app-lucky/luci-app-lucky/Makefile
-          test -f package/custom/luci-app-lucky/lucky/Makefile
-          git -C package/custom/luci-app-lucky rev-parse --short HEAD
-          grep -m1 '^PKG_VERSION:=' package/custom/luci-app-lucky/lucky/Makefile
-          grep -m1 '^PKG_VERSION:=' package/custom/luci-app-lucky/luci-app-lucky/Makefile
+          test -f package/lucky/Makefile
+          test -f package/luci-app-lucky/Makefile
+          test -f package/luci-i18n-lucky-zh-cn/Makefile
+          grep -q '^PKG_VERSION:=3.8.1$' package/lucky/Makefile
+          grep -q '^PKG_VERSION:=3.0.0-31$' package/luci-app-lucky/Makefile
+          grep -q '^PKG_VERSION:=3.0.0-31$' package/luci-i18n-lucky-zh-cn/Makefile
+          grep -m1 '^PKG_SOURCE_URL:=' package/lucky/Makefile
+          grep -m1 '^PKG_HASH:=' package/lucky/Makefile
+          grep -m1 '^PKG_HASH:=' package/luci-app-lucky/Makefile
+          grep -m1 '^PKG_HASH:=' package/luci-i18n-lucky-zh-cn/Makefile
 
       - name: Configure firmware
         shell: bash
@@ -318,9 +320,11 @@ jobs:
             echo 'CONFIG_PACKAGE_kmod-tun=y'
             echo 'CONFIG_PACKAGE_kmod-wireguard=y'
             echo 'CONFIG_PACKAGE_htop=y'
-            # Lucky DDNS / reverse proxy (sirpdboy/luci-app-lucky).
+            # Lucky 3.8.1 (official release) + LuCI app + Chinese translation.
             echo 'CONFIG_PACKAGE_lucky=y'
             echo 'CONFIG_PACKAGE_luci-app-lucky=y'
+            echo 'CONFIG_PACKAGE_luci-i18n-lucky-zh-cn=y'
+            echo 'CONFIG_PACKAGE_libuci-lua=y'
             printf '%s\n' "$EXTRA_CONFIG"
           } > .config
           make defconfig
@@ -347,8 +351,9 @@ jobs:
                      CONFIG_PACKAGE_kmod-oaf CONFIG_PACKAGE_appfilter CONFIG_PACKAGE_luci-app-appfilter \
                      CONFIG_PACKAGE_kmod-nft-tproxy CONFIG_PACKAGE_kmod-nft-socket \
                      CONFIG_PACKAGE_kmod-tun CONFIG_PACKAGE_kmod-wireguard \
-                     CONFIG_PACKAGE_htop \
-                     CONFIG_PACKAGE_lucky CONFIG_PACKAGE_luci-app-lucky; do
+                     CONFIG_PACKAGE_htop CONFIG_PACKAGE_libuci-lua \
+                     CONFIG_PACKAGE_lucky CONFIG_PACKAGE_luci-app-lucky \
+                     CONFIG_PACKAGE_luci-i18n-lucky-zh-cn; do
             grep -q "^${sym}=y$" .config \
               || { echo "::error::$sym was dropped by defconfig" >&2; exit 1; }
           done
