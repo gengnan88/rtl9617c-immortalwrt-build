@@ -253,6 +253,19 @@ jobs:
           echo "argon version=$ARGON_VERSION commit=$ARGON_COMMIT"
           echo "ARGON_COMMIT=$ARGON_COMMIT" >> "$GITHUB_ENV"
 
+      - name: Add Lucky (DDNS / reverse proxy)
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p package/custom
+          rm -rf package/custom/luci-app-lucky
+          git clone --depth 1 -b main https://github.com/sirpdboy/luci-app-lucky.git package/custom/luci-app-lucky
+          test -f package/custom/luci-app-lucky/luci-app-lucky/Makefile
+          test -f package/custom/luci-app-lucky/lucky/Makefile
+          git -C package/custom/luci-app-lucky rev-parse --short HEAD
+          grep -m1 '^PKG_VERSION:=' package/custom/luci-app-lucky/lucky/Makefile
+          grep -m1 '^PKG_VERSION:=' package/custom/luci-app-lucky/luci-app-lucky/Makefile
+
       - name: Configure firmware
         shell: bash
         env:
@@ -305,6 +318,9 @@ jobs:
             echo 'CONFIG_PACKAGE_kmod-tun=y'
             echo 'CONFIG_PACKAGE_kmod-wireguard=y'
             echo 'CONFIG_PACKAGE_htop=y'
+            # Lucky DDNS / reverse proxy (sirpdboy/luci-app-lucky).
+            echo 'CONFIG_PACKAGE_lucky=y'
+            echo 'CONFIG_PACKAGE_luci-app-lucky=y'
             printf '%s\n' "$EXTRA_CONFIG"
           } > .config
           make defconfig
@@ -331,7 +347,8 @@ jobs:
                      CONFIG_PACKAGE_kmod-oaf CONFIG_PACKAGE_appfilter CONFIG_PACKAGE_luci-app-appfilter \
                      CONFIG_PACKAGE_kmod-nft-tproxy CONFIG_PACKAGE_kmod-nft-socket \
                      CONFIG_PACKAGE_kmod-tun CONFIG_PACKAGE_kmod-wireguard \
-                     CONFIG_PACKAGE_htop; do
+                     CONFIG_PACKAGE_htop \
+                     CONFIG_PACKAGE_lucky CONFIG_PACKAGE_luci-app-lucky; do
             grep -q "^${sym}=y$" .config \
               || { echo "::error::$sym was dropped by defconfig" >&2; exit 1; }
           done
