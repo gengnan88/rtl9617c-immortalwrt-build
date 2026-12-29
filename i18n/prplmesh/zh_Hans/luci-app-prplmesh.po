@@ -1,0 +1,698 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%d (automatic)"
+msgstr "%d（自动）"
+
+msgid "%d extender(s) connected"
+msgstr "已连接 %d 个扩展器"
+
+msgid "%s (retrying)"
+msgstr "%s（重试中）"
+
+msgid "%s hands out a backhaul network that doesn't exist"
+msgstr "%s 分配了一个不存在的回程网络"
+
+msgid "%s is disabled"
+msgstr "%s 已禁用"
+
+msgid "%s is not encrypted with WPA2/WPA3"
+msgstr "%s 未使用 WPA2/WPA3 加密"
+
+msgid "%s – 2.4 GHz (dBm)"
+msgstr "%s – 2.4 GHz（dBm）"
+
+msgid "%s – 5/6 GHz (dBm)"
+msgstr "%s – 5/6 GHz（dBm）"
+
+msgid ", password "
+msgstr "，密码 "
+
+msgid "802.11k is disabled on %s"
+msgstr "%s 上的 802.11k 已禁用"
+
+msgid "802.11k relay"
+msgstr "802.11k 中继"
+
+msgid "802.11k: the client can measure the other access points"
+msgstr "802.11k：客户端可以测量其他接入点"
+
+msgid "802.11v (BSS transition) is disabled on %s"
+msgstr "%s 上的 802.11v（BSS 转换）已禁用"
+
+msgid "802.11v: the client accepts a request to move to another access point"
+msgstr "802.11v：客户端接受迁移到其他接入点的请求"
+
+msgid "A client is evaluated when its access point hears it worse than this: the signal at which the access point hears the nearest other one, plus this percentage of it (3% of -50 dBm gives -48 dBm). A client next to the other access point hears about that signal, so a little above it evaluates it there. Negative values put the threshold below the link, for later moves."
+msgstr "当接入点听到客户端信号差于此值时就会评估该客户端：该接入点听到最近另一个接入点的信号加上此百分比（-50 dBm 的 3% 得到 -48 dBm）。位于另一个接入点旁边的客户端大约就是该信号，因此略高于此值就会在那里评估。负值会把阈值设到链路以下，以便稍后移动。"
+
+msgid "A mesh network on the backhaul band needs Multi-AP fronthaul+backhaul mode, the backhaul credentials and WPS push button. Run the setup below."
+msgstr "回程频段上的 Mesh 网络需要 Multi-AP 前传+回传模式、回程凭据和 WPS 按钮。请运行下方设置。"
+
+msgid "Access point"
+msgstr "接入点"
+
+msgid "Add an extender"
+msgstr "添加扩展器"
+
+msgid "Add network"
+msgstr "添加网络"
+
+msgid "Add one with the WPS button below."
+msgstr "用下方 WPS 按钮添加一个。"
+
+msgid "Add radio"
+msgstr "添加射频"
+
+msgid "Advantage given to the current access point so clients do not bounce. With signal strength it is a percentage of its signal: 10% is about 7 dB at -70 dBm."
+msgstr "给当前接入点的优势，避免客户端来回跳动。信号强度模式下是信号的百分比：-70 dBm 的 10% 约为 7 dB。"
+
+msgid "After updating this app, log out of LuCI and in again (its permissions are granted at login)."
+msgstr "更新此应用后，请退出 LuCI 并重新登录（权限在登录时授予）。"
+
+msgid "Agent"
+msgstr "代理"
+
+msgid "Agent capabilities"
+msgstr "代理能力"
+
+msgid "Agent only (satellite)"
+msgstr "仅代理（卫星节点）"
+
+msgid "Agent steering threshold (dBm)"
+msgstr "代理引导阈值（dBm）"
+
+msgid "Apply the setup (Save & Apply) or run it again."
+msgstr "应用设置（保存并应用）或重新运行。"
+
+msgid "Asks every extender to put its 2.4 GHz radio on the channel of this router (at 20 MHz, though some keep 40 MHz), also those that pick their own channel (for example a TP-Link extender), and asks again if one moves away. Access points on overlapping channels interfere without sharing the air; on the same channel they take turns."
+msgstr "要求每个扩展器把 2.4 GHz 射频放到本路由器的信道上（20 MHz，部分设备仍保持 40 MHz），包括自行选信的设备（如 TP-Link 扩展器）；如果有设备跑到别的信道会再次要求。重叠信道的接入点会相互干扰而不会共享空口；同信道的接入点则轮流使用。"
+
+msgid "Automatic"
+msgstr "自动"
+
+msgid "Automatic channel selection"
+msgstr "自动信道选择"
+
+msgid "BSS transition (802.11v)"
+msgstr "BSS 转换（802.11v）"
+
+msgid "BSSID"
+msgstr "BSSID"
+
+msgid "Backhaul"
+msgstr "回程"
+
+msgid "Backhaul %s is WPA3 only"
+msgstr "回程 %s 仅支持 WPA3"
+
+msgid "Backhaul %s is disabled"
+msgstr "回程 %s 已禁用"
+
+msgid "Backhaul %s is not encrypted with WPA2/WPA3"
+msgstr "回程 %s 未使用 WPA2/WPA3 加密"
+
+msgid "Backhaul %s is visible"
+msgstr "回程 %s 是可见的"
+
+msgid "Backhaul band"
+msgstr "回程频段"
+
+msgid "Backhaul network"
+msgstr "回程网络"
+
+msgid "Backhaul network name"
+msgstr "回程网络名称"
+
+msgid "Backhaul password"
+msgstr "回程密码"
+
+msgid "Band steering"
+msgstr "频段引导"
+
+msgid "Band the extenders use to connect to the router. 5 GHz unless they are far away."
+msgstr "扩展器连接路由器使用的频段。除非距离很远，否则使用 5 GHz。"
+
+msgid "Bands"
+msgstr "频段"
+
+msgid "Basic prplMesh (EasyMesh) configuration. The service is restarted automatically when the settings are applied."
+msgstr "prplMesh（EasyMesh）基本配置。应用设置后服务会自动重启。"
+
+msgid "Cable to the main router"
+msgstr "网线连接主路由器"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Changes prepared. Review them with \"Unsaved Changes\" at the top and apply them with Save & Apply (WiFi restarts briefly)."
+msgstr "更改已准备。请在顶部“未保存的更改”中检查，然后点击“保存并应用”（WiFi 会短暂重启）。"
+
+msgid "Channels"
+msgstr "信道"
+
+msgid "Check the system log (prplmesh)."
+msgstr "检查系统日志（prplmesh）。"
+
+msgid "Checks"
+msgstr "检查"
+
+msgid "Checks what EasyMesh needs, prepares the configuration of the main router or of an OpenWrt extender, and adds extenders with WPS."
+msgstr "检查 EasyMesh 所需条件，准备主路由器或 OpenWrt 扩展器的配置，并通过 WPS 添加扩展器。"
+
+msgid "Choose the access point with the strongest signal as measured by the client (802.11k). When disabled, an estimated PHY rate is compared instead, which depends on the client capabilities."
+msgstr "选择客户端测得信号最强的接入点（802.11k）。禁用时改为比较估算的 PHY 速率，这取决于客户端能力。"
+
+msgid "Client"
+msgstr "客户端"
+
+msgid "Client steering"
+msgstr "客户端引导"
+
+msgid "Clients"
+msgstr "客户端"
+
+msgid "Clients see it and may try to connect. It is usually hidden."
+msgstr "客户端可以看到并尝试连接。通常应隐藏。"
+
+msgid "Clients that support 802.11v are asked to move and never disconnected. Those known not to support it are left alone; enable this to block them on their access point and disconnect them instead, so they reconnect to the better one (a short interruption)."
+msgstr "支持 802.11v 的客户端会被请求迁移，不会被断开。已知不支持的客户端保持不动；启用此项会在其接入点上阻止并断开它们，让其重新连接到更好的接入点（短暂中断）。"
+
+msgid "Clients whose signal drops below the threshold of their agent are evaluated and may be moved to another one. By default it is automatic: the signal at which the agent hears its nearest other agent plus 4 dB, shown in each empty field. Type a value to use it instead; clear it to go back to the automatic one. The 2.4 GHz value follows the 5 GHz one (plus the band difference) unless set."
+msgstr "当客户端信号低于其代理的阈值时会评估并可能移动到另一个代理。默认自动：代理听到最近另一个代理的信号加 4 dB，显示在每个空字段中。输入数值可覆盖；清空则恢复自动。未设置时 2.4 GHz 值跟随 5 GHz 值（加上频段差异）。"
+
+msgid "Comma separated interfaces on which clients may be steered. Usually the same as Interface."
+msgstr "可引导客户端的接口，逗号分隔。通常与“接口”相同。"
+
+msgid "Command failed"
+msgstr "命令失败"
+
+msgid "Connect a LAN port of this extender to the main router (or another extender)."
+msgstr "将此扩展器的 LAN 口连接到主路由器（或另一个扩展器）。"
+
+msgid "Connection events"
+msgstr "连接事件"
+
+msgid "Controller"
+msgstr "控制器"
+
+msgid "Controller + agent (main router)"
+msgstr "控制器 + 代理（主路由器）"
+
+msgid "Controller only"
+msgstr "仅控制器"
+
+msgid "DFS channel handling"
+msgstr "DFS 信道处理"
+
+msgid "Decide by signal strength"
+msgstr "按信号强度决定"
+
+msgid "Easy setup"
+msgstr "快速设置"
+
+msgid "EasyMesh"
+msgstr "EasyMesh"
+
+msgid "EasyMesh clients"
+msgstr "EasyMesh 客户端"
+
+msgid "EasyMesh is disabled"
+msgstr "EasyMesh 已禁用"
+
+msgid "EasyMesh settings"
+msgstr "EasyMesh 设置"
+
+msgid "EasyMesh setup"
+msgstr "EasyMesh 设置向导"
+
+msgid "EasyMesh status"
+msgstr "EasyMesh 状态"
+
+msgid "Enable EasyMesh"
+msgstr "启用 EasyMesh"
+
+msgid "Enable it in Settings or run the setup below."
+msgstr "请在“设置”中启用，或运行下方设置向导。"
+
+msgid "Encryption"
+msgstr "加密"
+
+msgid "Enter the backhaul network and its password (8 characters or more)."
+msgstr "输入回程网络及其密码（至少 8 个字符）。"
+
+msgid "Enter the backhaul network shown on the main router's setup page."
+msgstr "输入主路由器设置页显示的回程网络。"
+
+msgid "Extender (agent only)"
+msgstr "扩展器（仅代理）"
+
+msgid "Extenders bridge their clients over the backhaul: it needs 4-address (WDS) mode."
+msgstr "扩展器通过回程桥接客户端：需要 4 地址（WDS）模式。"
+
+msgid "Extenders can't be added with WPS"
+msgstr "无法通过 WPS 添加扩展器"
+
+msgid "Extenders connect to the router through a hidden backhaul network (Multi-AP backhaul BSS). Create it with the setup below."
+msgstr "扩展器通过隐藏的回程网络（Multi-AP 回程 BSS）连接路由器。请用下方设置向导创建。"
+
+msgid "Extenders on this router's 2.4 GHz channel"
+msgstr "扩展器使用本路由器的 2.4 GHz 信道"
+
+msgid "Extenders receive the backhaul network %s."
+msgstr "扩展器接收回程网络 %s。"
+
+msgid "Fix"
+msgstr "修复"
+
+msgid "Fix all"
+msgstr "全部修复"
+
+msgid "For EasyMesh agents that are not prplMesh (for example a TP-Link extender). Disabled: the controller decides for their clients too, measuring them from this router. Enabled: the agent may move a client whose signal drops below the threshold below, to an access point it picks itself without measuring the others."
+msgstr "用于非 prplMesh 的 EasyMesh 代理（例如 TP-Link 扩展器）。禁用：控制器也为其客户端做决定，并从本路由器测量。启用：代理可在客户端信号低于下方阈值时，自行选择接入点移动客户端，无需测量其他接入点。"
+
+msgid "For OpenWrt extenders with a WiFi backhaul: network "
+msgstr "对于使用 WiFi 回程的 OpenWrt 扩展器：网络 "
+
+msgid "For a WiFi backhaul: the backhaul network and password shown on the main router's setup page."
+msgstr "对于 WiFi 回程：主路由器设置页显示的回程网络和密码。"
+
+msgid "Fronthaul"
+msgstr "前传"
+
+msgid "General"
+msgstr "常规"
+
+msgid "IPv4"
+msgstr "IPv4"
+
+msgid "Interface"
+msgstr "接口"
+
+msgid "Interface %s."
+msgstr "接口 %s。"
+
+msgid "Interfaces and WPS can't be checked. After updating this app, log out of LuCI and in again (its permissions are granted at login)."
+msgstr "无法检查接口和 WPS。更新此应用后，请退出 LuCI 并重新登录（权限在登录时授予）。"
+
+msgid "Its interface isn't known, so WPS can't be started from here (see above)."
+msgstr "未知其接口，因此无法从这里启动 WPS（见上方）。"
+
+msgid "Join the mesh"
+msgstr "加入 Mesh"
+
+msgid "Learned from what each agent actually does. Clients are measured and moved with the standard EasyMesh mechanisms while their agent supports them; otherwise the other agents measure them and they are moved by disconnecting them, only if enabled in Settings."
+msgstr "根据每个代理的实际行为学习。代理支持时，使用标准 EasyMesh 机制测量和移动客户端；否则由其他代理测量，并仅在“设置”中启用时通过断开连接来移动。"
+
+msgid "Let other agents steer their clients"
+msgstr "允许其他代理引导其客户端"
+
+msgid "Lets the controller change channels and transmit power. Disable it to keep the channels set in Wireless."
+msgstr "允许控制器更改信道和发射功率。禁用则保持“无线”中设置的信道。"
+
+msgid "Load balancing"
+msgstr "负载均衡"
+
+msgid "Main hostapd interface of this radio."
+msgstr "此射频的主 hostapd 接口。"
+
+msgid "Main router (controller + agent)"
+msgstr "主路由器（控制器 + 代理）"
+
+msgid "Main router: controller and agent. Satellite (OpenWrt extender): agent only."
+msgstr "主路由器：控制器和代理。卫星节点（OpenWrt 扩展器）：仅代理。"
+
+msgid "Make sure it is free in the main router's network, or let the main router give it one. After applying that, this page is at the address the main router assigns."
+msgstr "确保它在主路由器网络中未被占用，或让主路由器分配一个。应用后，本页面位于主路由器分配的地址。"
+
+msgid "Management frame notifications are off on %s"
+msgstr "%s 上的管理帧通知已关闭"
+
+msgid "Measures other clients"
+msgstr "测量其他客户端"
+
+msgid "Mesh networks"
+msgstr "Mesh 网络"
+
+msgid "Mesh topology as seen by the prplMesh controller. Connected devices are listed in the Clients tab."
+msgstr "prplMesh 控制器看到的 Mesh 拓扑。已连接设备列在“客户端”标签页中。"
+
+msgid "Move"
+msgstr "移动"
+
+msgid "Move clients to the access point with the best signal."
+msgstr "将客户端移动到信号最好的接入点。"
+
+msgid "Move clients without 802.11v by disconnecting them"
+msgstr "对不支持 802.11v 的客户端通过断开来移动"
+
+msgid "Network"
+msgstr "网络"
+
+msgid "Networks (SSIDs)"
+msgstr "网络（SSID）"
+
+msgid "Networks the controller configures on every node of the mesh. Fronthaul is for clients; backhaul links the nodes (usually hidden, 5 GHz)."
+msgstr "控制器在 Mesh 每个节点上配置的网络。前传供客户端使用；回程连接节点（通常隐藏，5 GHz）。"
+
+msgid "No WiFi network is part of the mesh"
+msgstr "没有 WiFi 网络属于该 Mesh"
+
+msgid "No access point managed by EasyMesh on %s"
+msgstr "%s 上没有由 EasyMesh 管理的接入点"
+
+msgid "No access point network configured in Network → Wireless."
+msgstr "“网络 → 无线”中没有配置接入点网络。"
+
+msgid "No clients reported yet. Clients that were already connected when EasyMesh started can take about a minute to appear."
+msgstr "尚无客户端上报。EasyMesh 启动时已连接的客户端可能需要约一分钟才会出现。"
+
+msgid "No extender connected yet"
+msgstr "尚未连接扩展器"
+
+msgid "No network matches the EasyMesh network profiles. Pick them in the setup below."
+msgstr "没有网络匹配 EasyMesh 网络配置。请在下方设置向导中选择。"
+
+msgid "No topology available. Is the prplMesh controller running?"
+msgstr "没有可用拓扑。prplMesh 控制器是否正在运行？"
+
+msgid "Not running"
+msgstr "未运行"
+
+msgid "Not supported"
+msgstr "不支持"
+
+msgid "Not up yet."
+msgstr "尚未启动。"
+
+msgid "One main router runs the controller and decides for the whole mesh; OpenWrt extenders only run the agent and get their networks from it."
+msgstr "一台主路由器运行控制器并为整个 Mesh 做决定；OpenWrt 扩展器只运行代理，并从主路由器获取网络。"
+
+msgid "Only the main router may hand out addresses, or clients get wrong ones."
+msgstr "只允许主路由器分配地址，否则客户端可能拿到错误地址。"
+
+msgid "Partial: it only reports the access points of its last scan (table mode), it does not measure them on request. Some devices, like macOS, answer it empty; then the access points measure the client themselves."
+msgstr "部分支持：它只报告上次扫描的接入点（表模式），不会按请求测量。部分设备（如 macOS）会返回空结果；此时由接入点自行测量客户端。"
+
+msgid "Password"
+msgstr "密码"
+
+msgid "Pick at least one network."
+msgstr "至少选择一个网络。"
+
+msgid "Pick the WiFi networks of the mesh: the extenders will broadcast them too and clients roam between all access points. The setup creates the hidden backhaul network (random password) if there is none, enables 802.11k/v, Multi-AP and WPS on the networks, and writes the EasyMesh configuration. Nothing is applied until you Save & Apply."
+msgstr "选择 Mesh 的 WiFi 网络：扩展器也会广播它们，客户端可在所有接入点之间漫游。若没有回程网络，设置向导会创建一个隐藏回程网络（随机密码），在网络中启用 802.11k/v、Multi-AP 和 WPS，并写入 EasyMesh 配置。在点击“保存并应用”之前不会生效。"
+
+msgid "Prefer 5 GHz for clients that support it."
+msgstr "优先让支持 5 GHz 的客户端使用 5 GHz。"
+
+msgid "Prepare configuration"
+msgstr "准备配置"
+
+msgid "Prepares this device as an extender: EasyMesh agent only, an access point on each radio for the networks the main router sends, and the backhaul to the main router. Turn off its DHCP server too (see the checks). Nothing is applied until you Save & Apply."
+msgstr "将此设备准备为扩展器：仅运行 EasyMesh 代理，在每个射频上为主路由器下发的网络创建接入点，并建立到主路由器的回程。同时关闭其 DHCP 服务器（见检查项）。在点击“保存并应用”之前不会生效。"
+
+msgid "Press WPS here, then the WPS button of the extender within 2 minutes. It receives the backhaul network, connects and joins the mesh (the networks are configured by the controller). Useful when the router has no WPS button or it doesn't work."
+msgstr "在此点击 WPS，然后在 2 分钟内按下扩展器的 WPS 按钮。扩展器会接收回程网络、连接并加入 Mesh（网络由控制器配置）。适用于路由器没有 WPS 按钮或按钮失效的情况。"
+
+msgid "Radio"
+msgstr "射频"
+
+msgid "Radios"
+msgstr "射频"
+
+msgid "Raw output (bml_conn_map)"
+msgstr "原始输出（bml_conn_map）"
+
+msgid "Required interface %s doesn't exist"
+msgstr "所需接口 %s 不存在"
+
+msgid "Required interfaces"
+msgstr "所需接口"
+
+msgid "Return to DFS channels"
+msgstr "返回 DFS 信道"
+
+msgid "Roaming / steering"
+msgstr "漫游 / 引导"
+
+msgid "Roaming hysteresis (%)"
+msgstr "漫游迟滞（%）"
+
+msgid "Roaming threshold above the mesh link (%)"
+msgstr "高于 Mesh 链路的漫游阈值（%）"
+
+msgid "Roaming threshold per agent"
+msgstr "每个代理的漫游阈值"
+
+msgid "Role"
+msgstr "角色"
+
+msgid "Router"
+msgstr "路由器"
+
+msgid "Router (controller)"
+msgstr "路由器（控制器）"
+
+msgid "Run the setup below."
+msgstr "请运行下方设置向导。"
+
+msgid "Running (PID %d)"
+msgstr "运行中（PID %d）"
+
+msgid "SSID"
+msgstr "SSID"
+
+msgid "Services"
+msgstr "服务"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Setup"
+msgstr "设置向导"
+
+msgid "Show"
+msgstr "显示"
+
+msgid "Signal"
+msgstr "信号"
+
+msgid "Signal below which such an agent may move a client. Keep it low (a poor signal), or the agent moves clients that are fine."
+msgstr "低于此信号时，此类代理可以移动客户端。请保持较低值（较差信号），否则代理会移动信号良好的客户端。"
+
+msgid "Some extenders (e.g. TP-Link RE500X) only join a WPA2 backhaul."
+msgstr "部分扩展器（如 TP-Link RE500X）只能加入 WPA2 回程。"
+
+msgid "Start WPS"
+msgstr "启动 WPS"
+
+msgid "Status"
+msgstr "状态"
+
+msgid "Status: "
+msgstr "状态： "
+
+msgid "Steer to"
+msgstr "引导至"
+
+msgid "Steerable interfaces"
+msgstr "可引导接口"
+
+msgid "Steering %s failed: %s"
+msgstr "引导 %s 失败：%s"
+
+msgid "Steering failed: %s"
+msgstr "引导失败：%s"
+
+msgid "Steering request for %s sent to %s."
+msgstr "已向 %s 发送 %s 的引导请求。"
+
+msgid "Steers on its own"
+msgstr "自行引导"
+
+msgid "Supported"
+msgstr "支持"
+
+msgid "The EasyMesh access points of %s are disabled"
+msgstr "%s 的 EasyMesh 接入点已禁用"
+
+msgid "The LAN has a fixed address"
+msgstr "LAN 使用固定地址"
+
+msgid "The WiFi backhaul has no network or password"
+msgstr "WiFi 回程没有网络或密码"
+
+msgid "The WiFi status can't be read"
+msgstr "无法读取 WiFi 状态"
+
+msgid "The agent doesn't manage that radio. Run the setup below."
+msgstr "代理未管理该射频。请运行下方设置向导。"
+
+msgid "The agent waits for it and never starts. Run the setup below."
+msgstr "代理会一直等待它而无法启动。请运行下方设置向导。"
+
+msgid "The agent waits for these hostapd interfaces before starting. Normally the interfaces of all radios below."
+msgstr "代理启动前会等待这些 hostapd 接口。通常是下方所有射频的接口。"
+
+msgid "The backhaul network has no EasyMesh profile"
+msgstr "回程网络没有 EasyMesh 配置"
+
+msgid "The controller then can't give its credentials to the extenders. Run the setup below."
+msgstr "控制器将无法把凭据下发给扩展器。请运行下方设置向导。"
+
+msgid "The installed wpad/hostapd may lack WPS: install a full variant (e.g. wpad-mbedtls or wpad-openssl)."
+msgstr "已安装的 wpad/hostapd 可能缺少 WPS：请安装完整版本（如 wpad-mbedtls 或 wpad-openssl）。"
+
+msgid "The main router configures the networks on access points created for it. Run the setup below."
+msgstr "主路由器会为其创建的接入点配置网络。请运行下方设置向导。"
+
+msgid "The network is disabled."
+msgstr "网络已禁用。"
+
+msgid "The prplMesh agent is not running"
+msgstr "prplMesh 代理未运行"
+
+msgid "The prplMesh controller is not running"
+msgstr "prplMesh 控制器未运行"
+
+msgid "The wireless section (Network → Wireless) behind that interface."
+msgstr "该接口对应的无线配置节（网络 → 无线）。"
+
+msgid "There is no backhaul network"
+msgstr "没有回程网络"
+
+msgid "They are enabled when the main router sends the networks."
+msgstr "主路由器下发网络时会启用它们。"
+
+msgid "This device is"
+msgstr "此设备是"
+
+msgid "This device is an extender: the main router configures its WiFi networks."
+msgstr "此设备是扩展器：其 WiFi 网络由主路由器配置。"
+
+msgid "This extender runs a DHCP server on its LAN"
+msgstr "此扩展器在 LAN 上运行 DHCP 服务器"
+
+msgid "Topology"
+msgstr "拓扑"
+
+msgid "Type"
+msgstr "类型"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Use 802.11k measurements"
+msgstr "使用 802.11k 测量"
+
+msgid "WDS is off on backhaul %s"
+msgstr "回程 %s 的 WDS 已关闭"
+
+msgid "WPS active for 2 minutes. Press the WPS button of the extender now."
+msgstr "WPS 已激活 2 分钟。请现在按下扩展器的 WPS 按钮。"
+
+msgid "WPS onboarding configured on %s"
+msgstr "%s 已配置 WPS 入网"
+
+msgid "WPS onboarding isn't ready: see the checks above."
+msgstr "WPS 入网尚未就绪：请查看上方检查项。"
+
+msgid "WPS onboarding ready on %s"
+msgstr "%s 已准备好 WPS 入网"
+
+msgid "Which hostapd interface prplMesh manages on each radio. Any name works (for example phy1-ap0 or wlan1); it no longer has to be renamed to wlanN."
+msgstr "prplMesh 在每个射频上管理的 hostapd 接口。任意名称均可（例如 phy1-ap0 或 wlan1），不再需要重命名为 wlanN。"
+
+msgid "WiFi backhaul to %s (%s)"
+msgstr "WiFi 回程到 %s（%s）"
+
+msgid "WiFi devices connected to the mesh and the access point they use. \"Move\" asks the client to roam to another access point (802.11v BSS transition); the client may refuse."
+msgstr "连接到 Mesh 的 WiFi 设备及其使用的接入点。“移动”会请求客户端漫游到另一个接入点（802.11v BSS 转换）；客户端可能拒绝。"
+
+msgid "WiFi, %s"
+msgstr "WiFi，%s"
+
+msgid "Width"
+msgstr "频宽"
+
+msgid "Wired backhaul"
+msgstr "有线回程"
+
+msgid "Wired backhaul / LAN bridge"
+msgstr "有线回程 / LAN 网桥"
+
+msgid "Wireless backhaul band"
+msgstr "无线回程频段"
+
+msgid "Wireless network"
+msgstr "无线网络"
+
+msgid "With a cable backhaul it joins on its own once applied. With a WiFi backhaul, enter the backhaul network shown on the main router's setup page above; it then connects and gets the networks from the main router."
+msgstr "使用有线回程时，应用后会自动加入。使用 WiFi 回程时，请输入上方主路由器设置页显示的回程网络；之后它会连接并从主路由器获取网络。"
+
+msgid "Without it clients can't be asked to move to a better access point."
+msgstr "没有它就无法请求客户端移动到更好的接入点。"
+
+msgid "Without it clients can't report how they hear the other access points, and roaming can't compare them."
+msgstr "没有它客户端无法报告对其他接入点的信号，漫游也就无法比较。"
+
+msgid "advertised"
+msgstr "已通告"
+
+msgid "automatic"
+msgstr "自动"
+
+msgid "automatic (first network + \"-BH\")"
+msgstr "自动（第一个网络 + \"-BH\"）"
+
+msgid "ch."
+msgstr "信道"
+
+msgid "hostapd on %s does not answer WPS requests"
+msgstr "%s 上的 hostapd 不响应 WPS 请求"
+
+msgid "last: %s"
+msgstr "上次：%s"
+
+msgid "multi_ap_backhaul_ssid is \"%s\". Run the setup below."
+msgstr "multi_ap_backhaul_ssid 为 \"%s\"。请运行下方设置向导。"
+
+msgid "no"
+msgstr "否"
+
+msgid "no (learned from its reports)"
+msgstr "否（根据其报告得知）"
+
+msgid "not connected"
+msgstr "未连接"
+
+msgid "not seen yet"
+msgstr "尚未发现"
+
+msgid "not tried yet"
+msgstr "尚未尝试"
+
+msgid "not working"
+msgstr "不可用"
+
+msgid "prplMesh agent is running"
+msgstr "prplMesh 代理正在运行"
+
+msgid "prplMesh is running"
+msgstr "prplMesh 正在运行"
+
+msgid "prplMesh radio %s uses %s, which doesn't exist"
+msgstr "prplMesh 射频 %s 使用了不存在的 %s"
+
+msgid "prplMesh uses them to follow client association requests."
+msgstr "prplMesh 用它们跟踪客户端关联请求。"
+
+msgid "works"
+msgstr "可用"
+
+msgid "yes"
+msgstr "是"
