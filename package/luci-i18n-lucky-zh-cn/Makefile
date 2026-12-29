@@ -2,13 +2,13 @@ include $(TOPDIR)/rules.mk
 
 # Official Lucky Simplified Chinese LuCI translation from https://release.66666.host/v3.8.1/
 PKG_NAME:=luci-i18n-lucky-zh-cn
-PKG_VERSION:=3.0.0-31
-PKG_RELEASE:=1
+PKG_VERSION:=3.0.0
+PKG_RELEASE:=31
 PKG_SOURCE:=luci-i18n-lucky-zh-cn_3.0.0-31_all.ipk
 PKG_SOURCE_URL:=https://release.66666.host/v3.8.1/ipk/
 PKG_HASH:=b2dfc82d38dcb1663da5eb9c511fa867522c1201cbf934f35d94f0233839a2cf
 PKG_LICENSE:=MIT
-PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(subst -,_,$(PKG_VERSION))
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)-r$(PKG_RELEASE)
 
 include $(INCLUDE_DIR)/package.mk
 

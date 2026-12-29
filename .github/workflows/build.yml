@@ -261,8 +261,10 @@ jobs:
           test -f package/luci-app-lucky/Makefile
           test -f package/luci-i18n-lucky-zh-cn/Makefile
           grep -q '^PKG_VERSION:=3.8.1$' package/lucky/Makefile
-          grep -q '^PKG_VERSION:=3.0.0-31$' package/luci-app-lucky/Makefile
-          grep -q '^PKG_VERSION:=3.0.0-31$' package/luci-i18n-lucky-zh-cn/Makefile
+          grep -q '^PKG_VERSION:=3.0.0$' package/luci-app-lucky/Makefile
+          grep -q '^PKG_RELEASE:=31$' package/luci-app-lucky/Makefile
+          grep -q '^PKG_VERSION:=3.0.0$' package/luci-i18n-lucky-zh-cn/Makefile
+          grep -q '^PKG_RELEASE:=31$' package/luci-i18n-lucky-zh-cn/Makefile
           grep -m1 '^PKG_SOURCE_URL:=' package/lucky/Makefile
           grep -m1 '^PKG_HASH:=' package/lucky/Makefile
           grep -m1 '^PKG_HASH:=' package/luci-app-lucky/Makefile

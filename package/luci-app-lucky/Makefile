@@ -2,13 +2,13 @@ include $(TOPDIR)/rules.mk
 
 # Official Lucky LuCI package from https://release.66666.host/v3.8.1/
 PKG_NAME:=luci-app-lucky
-PKG_VERSION:=3.0.0-31
-PKG_RELEASE:=1
+PKG_VERSION:=3.0.0
+PKG_RELEASE:=31
 PKG_SOURCE:=luci-app-lucky_3.0.0-31_all.ipk
 PKG_SOURCE_URL:=https://release.66666.host/v3.8.1/ipk/
 PKG_HASH:=6bd56fc6e759760f3f4900912791b3ce023c0063a868292d1e88d20c2e01e9a1
 PKG_LICENSE:=MIT
-PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(subst -,_,$(PKG_VERSION))
+PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)-r$(PKG_RELEASE)
 
 include $(INCLUDE_DIR)/package.mk
 
