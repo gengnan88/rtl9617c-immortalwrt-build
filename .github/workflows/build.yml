@@ -394,6 +394,9 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
+          # The cached dl/ directory may contain the old Wanji ipk with the same
+          # filename; remove it so the standard Lucky 2.27.2 package is downloaded.
+          rm -f dl/lucky_2.27.2-1_aarch64_cortex-a53.ipk
           JOBS=$(nproc)
           [ "$JOBS" -gt 8 ] && JOBS=8
           echo "building $PROFILE with -j$JOBS"
