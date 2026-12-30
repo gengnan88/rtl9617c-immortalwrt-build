@@ -253,14 +253,15 @@ jobs:
           echo "argon version=$ARGON_VERSION commit=$ARGON_COMMIT"
           echo "ARGON_COMMIT=$ARGON_COMMIT" >> "$GITHUB_ENV"
 
-      - name: Verify Lucky official 3.8.1 packages
+      - name: Verify Lucky 2.27.2 Wanji packages
         shell: bash
         run: |
           set -euo pipefail
           test -f package/lucky/Makefile
           test -f package/luci-app-lucky/Makefile
           test -f package/luci-i18n-lucky-zh-cn/Makefile
-          grep -q '^PKG_VERSION:=3.8.1$' package/lucky/Makefile
+          grep -q '^PKG_VERSION:=2.27.2$' package/lucky/Makefile
+          grep -q '^PKG_SOURCE_URL:=https://release.66666.host/v2.27.2/ipk/wanji/aarch64_cortex-a53/$' package/lucky/Makefile
           grep -q '^PKG_VERSION:=3.0.0$' package/luci-app-lucky/Makefile
           grep -q '^PKG_RELEASE:=31$' package/luci-app-lucky/Makefile
           grep -q '^PKG_VERSION:=3.0.0$' package/luci-i18n-lucky-zh-cn/Makefile
@@ -323,7 +324,7 @@ jobs:
             echo 'CONFIG_PACKAGE_kmod-tun=y'
             echo 'CONFIG_PACKAGE_kmod-wireguard=y'
             echo 'CONFIG_PACKAGE_htop=y'
-            # Lucky 3.8.1 (official release) + LuCI app + Chinese translation.
+            # Lucky 2.27.2 Wanji (official old full build) + LuCI app + Chinese translation.
             echo 'CONFIG_PACKAGE_lucky=y'
             echo 'CONFIG_PACKAGE_luci-app-lucky=y'
             echo 'CONFIG_PACKAGE_luci-i18n-lucky-zh-cn=y'

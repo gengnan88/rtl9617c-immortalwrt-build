@@ -1,12 +1,12 @@
 include $(TOPDIR)/rules.mk
 
-# Official Lucky package from https://release.66666.host/v3.8.1/
+# Official Lucky Wanji (full) package from https://release.66666.host/v2.27.2/
 PKG_NAME:=lucky
-PKG_VERSION:=3.8.1
+PKG_VERSION:=2.27.2
 PKG_RELEASE:=1
-PKG_SOURCE:=lucky_3.8.1-1_aarch64_cortex-a53.ipk
-PKG_SOURCE_URL:=https://release.66666.host/v3.8.1/ipk/lucky/aarch64_cortex-a53/
-PKG_HASH:=fafcdba04e7fa8a2754ab168fb4ddaa08042066c95fad75143c5be912bdeb75e
+PKG_SOURCE:=lucky_2.27.2-1_aarch64_cortex-a53.ipk
+PKG_SOURCE_URL:=https://release.66666.host/v2.27.2/ipk/wanji/aarch64_cortex-a53/
+PKG_HASH:=209a8f75732650ae3d0b787ae86034a53efe959686c2b1258bc33ec4e6d3ee07
 PKG_LICENSE:=MIT
 PKG_BUILD_DIR:=$(BUILD_DIR)/$(PKG_NAME)-$(PKG_VERSION)
 
