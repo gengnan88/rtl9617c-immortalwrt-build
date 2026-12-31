@@ -271,6 +271,18 @@ jobs:
           grep -m1 '^PKG_HASH:=' package/luci-app-lucky/Makefile
           grep -m1 '^PKG_HASH:=' package/luci-i18n-lucky-zh-cn/Makefile
 
+      - name: Verify mini-frps source package
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f package/mini-frps/Makefile
+          test -f package/mini-frps/src/mini-frps.c
+          test -f package/mini-frps/src/frp_crypto.h
+          test -f package/mini-frps/files/mini-frps.init
+          test -f package/mini-frps/files/mini-frps.config
+          grep -q '^PKG_NAME:=mini-frps$' package/mini-frps/Makefile
+          grep -q 'BuildPackage,mini-frps' package/mini-frps/Makefile
+
       - name: Configure firmware
         shell: bash
         env:
@@ -336,6 +348,8 @@ jobs:
             echo 'CONFIG_PACKAGE_frps=y'
             echo 'CONFIG_PACKAGE_luci-app-frps=y'
             echo 'CONFIG_PACKAGE_luci-i18n-frps-zh-cn=y'
+            # mini-frps: self-built tiny C frp server (frp wire v2, compatible with mini-frpc).
+            echo 'CONFIG_PACKAGE_mini-frps=y'
             echo 'CONFIG_PACKAGE_ddns-scripts=y'
             echo 'CONFIG_PACKAGE_ddns-scripts-services=y'
             echo 'CONFIG_PACKAGE_ddns-scripts-aliyun=y'
@@ -375,7 +389,7 @@ jobs:
                      CONFIG_PACKAGE_frpc CONFIG_PACKAGE_luci-app-frpc \
                      CONFIG_PACKAGE_luci-i18n-frpc-zh-cn \
                      CONFIG_PACKAGE_frps CONFIG_PACKAGE_luci-app-frps \
-                     CONFIG_PACKAGE_luci-i18n-frps-zh-cn \
+                     CONFIG_PACKAGE_luci-i18n-frps-zh-cn CONFIG_PACKAGE_mini-frps \
                      CONFIG_PACKAGE_ddns-scripts CONFIG_PACKAGE_ddns-scripts-services \
                      CONFIG_PACKAGE_ddns-scripts-aliyun CONFIG_PACKAGE_ddns-scripts-cloudflare \
                      CONFIG_PACKAGE_ddns-scripts-dnspod \
@@ -418,6 +432,7 @@ jobs:
             logs/package/lucky
             logs/package/luci-app-lucky
             logs/package/luci-i18n-lucky-zh-cn
+            logs/package/mini-frps
           if-no-files-found: ignore
           retention-days: 7
 
